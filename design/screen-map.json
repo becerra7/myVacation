@@ -1,0 +1,7 @@
+{
+  "$comment": "Maps design-tool screen titles <-> repo screen IDs. Tools should title artifacts with the screen ID.",
+  "screens": {
+    "signin": { "title": "signin", "compose": "presentation/auth/SignInScreen.kt" },
+    "trips": { "title": "trips", "compose": "presentation/trips/TripsScreen.kt" }
+  }
+}

@@ -2,6 +2,19 @@
 secrets/secrets.local.env
 .env
 *.local.env
+!secrets/secrets.local.env.example
+
+# Gradle / Kotlin / build outputs
+.gradle/
+build/
+**/build/
+!src/**/build/
+.kotlin/
+local.properties
+
+# Node (wasmJs toolchain)
+node_modules/
+kotlin-js-store/
 
 # Playwright auth/session state
 **/.auth/

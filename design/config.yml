@@ -1,0 +1,7 @@
+# Design bridge config. The repo manifest (tokens.json + DESIGN.md + screens) is
+# the source of truth; visual tools are viewers. See the design-bridge skill.
+tool: none   # none = agent-driven. Switch to `stitch` or `claude` later.
+theme:
+  defaultMode: light
+  supportsDark: true
+generatedThemePath: composeApp/src/commonMain/kotlin/com/albert/myvacation/theme

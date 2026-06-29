@@ -1,0 +1,5 @@
+name = "myvacation"
+compatibility_date = "2026-06-29"
+
+# Static web build output served by Cloudflare Pages (KMP wasmJs production output).
+pages_build_output_dir = "composeApp/build/dist/wasmJs/productionExecutable"

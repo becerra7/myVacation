@@ -1,0 +1,17 @@
+# Supabase local config. The remote project is created by you (see SECRETS.md).
+# `project_id` is set by `supabase link`; leave as the slug for local dev.
+project_id = "myvacation"
+
+[auth]
+site_url = "http://localhost:8080"
+# Add staging + production Cloudflare Pages URLs here once known.
+additional_redirect_urls = ["http://localhost:8080", "http://localhost:*"]
+
+[auth.external.google]
+enabled = true
+# Filled from env at deploy; never commit real values.
+client_id = "env(GOOGLE_CLIENT_ID)"
+secret = "env(GOOGLE_CLIENT_SECRET)"
+# Scopes for the "don't reinvent the wheel" integrations (Calendar/Gmail/Drive).
+# Request incrementally — basic sign-in needs only openid/email/profile.
+# skip_nonce_check is left default.
